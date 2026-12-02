@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "dependencies": {
     "n8n": "2.40.7",
-    "n8n-workflow": "2.40.1"
+    "n8n-workflow": "3.4.1"
   },
   "scripts": {
     "test:security": "node --test host-security.test.mjs"
